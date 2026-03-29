@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!-- El DOCTYPE le dice al navegador que este es un documento HTML5 -->
+<html lang='es'>
+<!-- lang='es' indica el idioma para accesibilidad y SEO -->
+<head>
+ <!-- El <head> contiene información sobre la página, NO se muestra al usuario --
+>
+ <meta charset='UTF-8'>
+ <!-- UTF-8 permite caracteres especiales como ñ, á, é, í, ó, ú -->
+ <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+ <!-- ESENCIAL para que el sitio sea responsivo en móviles -->
+ <meta name='description' content='Descripción de tu página para buscadores'>
+ <!-- Aparece en los resultados de Google — muy importante para SEO -->
+ <title>Mi Sitio Web | Nombre de la Página</title>
+ <!-- El título aparece en la pestaña del navegador y en Google -->
+ <link rel='stylesheet' href='css/styles.css'>
+ <!-- Aquí enlazamos nuestro archivo de estilos CSS -->
+</head>
+<body>
+ <!-- Todo lo que aparece en la página va dentro del <body> -->
+ <!-- NAVEGACIÓN -->
+ <header>
+ <nav class='navbar'>
+ <div class='logo'>
+ <a href='index.html'>Mi Sitio</a>
+ </div>
+ <ul class='nav-links'>
+ <li><a href='index.html'>Inicio</a></li>
+<li><a href='sobre-mi.html'>Sobre mí</a></li>
+ <li><a href='galeria.html'>Galería de juegos</a></li>
+ <li><a href='contacto.html'>Contacto</a></li>
+ </ul>
+ </nav>
+ </header>
+ <!-- CONTENIDO PRINCIPAL DE CADA PÁGINA -->
+ <main>
+<!-- SECCIÓN HERO (Banner principal) -->
+<section class='hero'>
+ <div class='hero-content'>
+ <h1>Hola, soy <span class='highlight'>Andres Hernandez</span></h1>
+ <!-- <h1> es el título principal — solo debe haber uno por página -->
+ <p class='hero-subtitle'>Diseñador | Desarrollador | Creador</p>
+ <a href='sobre-mi.html' class='btn btn-primary'>Conóceme</a>
+ <a href='contacto.html' class='btn btn-outline'>Contáctame</a>
+ </div>
+ <div class='hero-image'>
+ <img src='img/andresFoto2.jpeg' alt='Foto de perfil de Tu Nombre'>
+ <!-- El atributo alt es OBLIGATORIO para accesibilidad -->
+ </div>
+</section>
+<!-- SECCIÓN DE PRESENTACIÓN -->
+<section class='about-preview'>
+ <h2>¿Quién soy?</h2>
+ <p>Profesional en Negocios Internacionales con hambre de aprender a desarrollar e ingresar a este mundo de la programacion.</p>
+ <a href='sobre-mi.html' class='btn btn-secondary'>Ver más →</a>
+</section>
+<!-- SECCIÓN DE SERVICIOS DESTACADOS -->
+<section class='services-preview'>
+ <h2>Mis Servicios</h2>
+ <div class='cards-grid'>
+ <!-- Tarjeta 1 -->
+ <div class='card'>
+ <span class='card-icon'>💻</span>
+ <h3>Diseño Web</h3>
+ <p>Creación de interfaces atractivas y funcionales.</p>
+ </div>
+ <!-- Tarjeta 2 -->
+ <div class='card'>
+ <span class='card-icon'>👨‍💻</span>
+ <h3>Desarrollo</h3>
+ <p>Implementación con HTML, CSS y JavaScript.</p>
+ </div>
+ <!-- Tarjeta 3 -->
+ <div class='card'>
+ <span class='card-icon'>📱💻</span>
+ <h3>Diseño Responsivo</h3>
+ <p>Sitios que funcionan en todos los dispositivos.</p>
+ </div>
+ </div>
+</section>
+ </main>
+ <!-- PIE DE PÁGINA -->
+ <footer>
+ <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+ <p>
+ <a href='index.html'>Inicio</a> |
+ <a href='contacto.html'>Contacto</a>
+ </p>
+ </footer>
+</body>
+</html
